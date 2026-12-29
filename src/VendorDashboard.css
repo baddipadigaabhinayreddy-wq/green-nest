@@ -1,0 +1,31 @@
+.vendor-page { padding-top: 18px; padding-bottom: 48px; min-height: 65vh; }
+.vendor-note, .vendor-panel p { color: var(--muted); line-height: 1.5; }
+.vendor-tabs, .vendor-actions, .vendor-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.vendor-tabs { margin: 20px 0; border-bottom: 1px solid var(--line); }
+.vendor-tabs button { padding: 10px 5px; border: 0; background: none; color: var(--muted); font-weight: 600; }
+.vendor-tabs button.active { color: var(--deep); border-bottom: 2px solid var(--deep); }
+.vendor-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+.vendor-stat, .vendor-panel { background: #fffef9; border: 1px solid var(--line); border-radius: 18px; padding: clamp(16px, 2.5vw, 30px); }
+.vendor-stat { display: grid; gap: 8px; }
+.vendor-stat small, .vendor-row small { color: var(--muted); }
+.vendor-stat strong { font: 400 clamp(27px, 3vw, 45px) var(--serif); }
+.vendor-panel h2 { font: 400 clamp(27px, 3vw, 40px)/1.15 var(--serif); letter-spacing: -.04em; margin-bottom: 8px; }
+.vendor-heading { justify-content: space-between; }
+.vendor-list { display: grid; margin-top: 12px; }
+.vendor-row { display: flex; align-items: center; gap: 14px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.vendor-row img { width: 58px; height: 58px; object-fit: cover; border-radius: 9px; }
+.vendor-row > div { flex: 1; display: grid; gap: 4px; min-width: 0; }
+.vendor-row b { white-space: nowrap; }
+.vendor-row select, .vendor-form input, .vendor-form select { padding: 9px; border: 1px solid #bdcbb7; border-radius: 8px; color: var(--ink); background: white; }
+.vendor-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; background: #edf2e5; border-radius: 12px; padding: 16px; margin: 15px 0; }
+.vendor-form h3, .vendor-form fieldset, .vendor-form .vendor-actions { grid-column: 1 / -1; }
+.vendor-form label:not(.time-option) { display: grid; gap: 5px; font-size: 14px; }
+.vendor-form fieldset { border: 1px solid var(--line); border-radius: 9px; }
+.vendor-form .time-option { display: inline-flex; }
+.vendor-subheading { margin-top: 30px; }
+.vendor-message { background: #e5efdc; padding: 10px 14px; border-radius: 9px; margin-bottom: 12px; }
+@media (max-width: 760px) {
+  .vendor-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vendor-row { flex-wrap: wrap; gap: 9px; }
+  .vendor-form { grid-template-columns: 1fr; }
+}

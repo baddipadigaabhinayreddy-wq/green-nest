@@ -1,0 +1,6 @@
+.admin-page { padding-top: 18px; padding-bottom: 48px; min-height: 65vh; }
+.admin-note { color: var(--muted); line-height: 1.5; }
+.admin-section { margin-top: 16px; }
+.admin-inline-form { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin: 16px 0; }
+.admin-inline-form label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; flex: 1; min-width: 180px; }
+.admin-inline-form input { width: 100%; padding: 11px; border: 1px solid #bdcbb7; border-radius: 9px; background: white; color: var(--ink); }

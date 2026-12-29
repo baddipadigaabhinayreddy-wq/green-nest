@@ -1,0 +1,25 @@
+.market-location { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 0 13px; }
+.market-location label { display: inline-flex; align-items: center; gap: 9px; color: var(--deep); font-weight: 650; font-size: 14px; }
+.market-location select, .partner-form input:not([type="checkbox"]), .partner-form select, .vendor-city-select select {
+  border: 1px solid var(--line); background: #fffef9; color: var(--ink); border-radius: 10px; padding: 8px 12px; font: inherit;
+}
+.market-location > span, .partner-note { color: var(--muted); font-size: 14px; }
+.partner-page { padding: 18px 0 48px; }
+.partner-note { margin-bottom: 20px; }
+.partner-form { display: grid; gap: 16px; max-width: 560px; padding: 24px; border: 1px solid var(--line); border-radius: 20px; background: #fffef9; }
+.partner-form > label { display: grid; gap: 6px; font-weight: 600; }
+.partner-form fieldset { border: 1px solid var(--line); border-radius: 10px; }
+.partner-check { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+.partner-check input { accent-color: var(--deep); }
+.partner-form .primary-button { justify-self: start; }
+.vendor-city-select { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 12px 0; font-weight: 600; }
+@media (max-width: 600px) { .market-location > span { display: none; } }
+.market-product-location { color: var(--muted); font-size: 13px; }
+.partner-form textarea, .partner-review textarea { font: inherit; min-height: 85px; resize: vertical; border: 1px solid var(--line); background: #fffef9; color: var(--ink); border-radius: 10px; padding: 10px 12px; }
+.partner-history { margin-bottom: 20px; max-width: 680px; }
+.partner-history-item { display: grid; gap: 5px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.partner-history-item span { color: var(--muted); }
+.partner-history-item button { justify-self: start; }
+.partner-review { display: grid; gap: 12px; max-width: 650px; margin-top: 20px; padding: 18px; border: 1px solid var(--line); border-radius: 14px; }
+.partner-review fieldset { border: 1px solid var(--line); border-radius: 10px; }
+.partner-review > label { display: grid; gap: 6px; font-weight: 600; }

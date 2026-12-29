@@ -1,0 +1,12 @@
+.update-count, .new-update { display: inline-flex; align-items: center; justify-content: center; border-radius: 20px; background: #dcebcf; color: #31552f; font-size: 11px; font-weight: 700; padding: 2px 7px; }
+.updates-heading { display: flex; justify-content: space-between; gap: 12px; align-items: end; margin: 18px 0; flex-wrap: wrap; }
+.updates-heading h2, .updates-section .cart-empty h3 { font: 400 clamp(24px, 3vw, 34px)/1.15 var(--serif); }
+.updates-heading p, .update-card p { color: var(--muted); font-size: 14px; margin-top: 5px; }
+.updates-list { display: grid; gap: 12px; }
+.update-card { display: flex; gap: 13px; align-items: start; padding: 17px; border: 1px solid var(--line); border-radius: 16px; background: #fffef9; }
+.update-card.unread { border-color: #a8bd97; background: #f1f6e9; }
+.update-icon { display: grid; place-items: center; width: 36px; height: 36px; flex: 0 0 auto; border-radius: 50%; color: var(--deep); background: #e1ecd7; }
+.update-title { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.update-read { margin-left: auto; white-space: nowrap; }
+.updates-section button:disabled { opacity: .5; cursor: default; }
+@media (max-width: 520px) { .update-card { flex-wrap: wrap; } .update-read { margin-left: 49px; } }
